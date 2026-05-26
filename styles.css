@@ -1,0 +1,256 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+/* --- 1. HEADER (Logo a la izquierda, menú a la derecha) --- */
+.main-header {
+    display: flex;
+    justify-content: space-between; /* Separa los extremos */
+    align-items: center;
+    background-color: #8b5cf6; /* Tono morado principal del diseño */
+    padding: 15px 50px;
+    color: white;
+}
+
+.main-header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px; /* Separación entre links */
+}
+
+.nav-menu a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-menu a:hover {
+    color: white;
+}
+
+/* --- 2. HERO (Texto a la izquierda, imagen a la derecha) --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background-color: white;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: #1e1b4b;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #8b5cf6;
+}
+
+.hero-text p {
+    color: #64748b;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #8b5cf6;
+    border: 1px solid #8b5cf6;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px; /* Bordes redondeados como en la foto */
+    object-fit: cover;
+}
+
+/* --- 3. BENEFICIOS (3 items centrados y distribuidos) --- */
+.benefits-section {
+    display: flex;
+    justify-content: space-around; /* Distribución equitativa */
+    align-items: center;
+    background-color: #f5f3ff; /* Fondo morado muy claro */
+    padding: 30px 50px;
+    gap: 20px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 300px;
+}
+
+.benefit-icon {
+    background-color: #ddd6fe;
+    color: #6d28d9;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.benefit-info h3 {
+    font-size: 1rem;
+    color: #1e1b4b;
+    margin-bottom: 4px;
+}
+
+.benefit-info p {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* --- 4. PRODUCTOS (4 tarjetas en fila y espaciadas) --- */
+.products-container {
+    padding: 60px 50px;
+    background-color: white;
+}
+
+.products-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1e1b4b;
+    font-size: 1.8rem;
+    position: relative;
+}
+
+/* Pequeña línea debajo del título dinámico */
+.products-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #8b5cf6;
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+
+.products-grid {
+    display: flex;
+    justify-content: space-between; /* Espaciadas uniformemente */
+    gap: 20px;
+}
+
+.product-card {
+    flex: 1; /* Hace que todas midan lo mismo */
+    background-color: #f8fafc;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.product-content h3 {
+    font-size: 1.1rem;
+    color: #1e1b4b;
+}
+
+.product-content .price {
+    font-weight: bold;
+    color: #334155;
+}
+
+.product-content p {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+/* --- 5. FOOTER (Texto izq, redes centro, texto der) --- */
+.main-footer {
+    display: flex;
+    justify-content: space-between; /* Distribuye en tres bloques */
+    align-items: center;
+    background-color: #0f172a; /* Fondo oscuro */
+    color: #94a3b8;
+    padding: 25px 50px;
+    font-size: 0.85rem;
+}
+
+.footer-center {
+    display: flex;
+    gap: 20px; /* Espacio entre los iconos de redes */
+}
+
+.footer-center a {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.footer-center a:hover {
+    color: white;
+}
+
+.footer-right i {
+    font-size: 0.9rem;
+}
